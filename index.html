@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulir Pendaftaran Sekolah</title>
+
+  <style>
+    /* Background halaman */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #4facfe, #00f2fe);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    /* Kotak form */
+    .container {
+      background: white;
+      padding: 25px 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      width: 400px;
+    }
+
+    .container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    fieldset {
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      margin-bottom: 15px;
+      padding: 15px;
+    }
+
+    legend {
+      font-weight: bold;
+      color: #4facfe;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 14px;
+      color: #444;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 12px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    input[type="radio"] {
+      width: auto;
+      margin-right: 5px;
+    }
+
+    .btn {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .btn input {
+      width: 48%;
+      background: #4facfe;
+      border: none;
+      color: white;
+      font-weight: bold;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn input:hover {
+      background: #00c6fb;
+    }
+
+    .btn input[type="reset"] {
+      background: #ff5e62;
+    }
+
+    .btn input[type="reset"]:hover {
+      background: #ff2a2a;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Formulir Pendaftaran Sekolah</h2>
+    <form action="#" method="post">
+      <!-- Data Diri -->
+      <fieldset>
+        <legend>Data Diri</legend>
+        <label for="nama">Nama Lengkap</label>
+        <input type="text" id="nama" name="nama" required>
+
+        <label for="ttl">Tempat, Tanggal Lahir</label>
+        <input type="text" id="ttl" name="ttl" placeholder="Contoh: Jakarta, 01 Januari 2010">
+
+        <label>Jenis Kelamin</label>
+        <input type="radio" id="laki" name="jk" value="Laki-laki" required> Laki-laki
+        <input type="radio" id="perempuan" name="jk" value="Perempuan" required> Perempuan
+
+        <label for="agama">Agama</label>
+        <select id="agama" name="agama" required>
+          <option value="">--Pilih Agama--</option>
+          <option value="Islam">Islam</option>
+          <option value="Kristen">Kristen</option>
+          <option value="Katolik">Katolik</option>
+          <option value="Hindu">Hindu</option>
+          <option value="Buddha">Buddha</option>
+          <option value="Konghucu">Konghucu</option>
+        </select>
+      </fieldset>
+
+      <!-- Data Kontak -->
+      <fieldset>
+        <legend>Data Kontak</legend>
+        <label for="alamat">Alamat</label>
+        <textarea id="alamat" name="alamat" rows="3" required></textarea>
+
+        <label for="telepon">No. Telepon</label>
+        <input type="tel" id="telepon" name="telepon" placeholder="081234567890">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+      </fieldset>
+
+      <!-- Data Orang Tua -->
+      <fieldset>
+        <legend>Data Orang Tua/Wali</legend>
+        <label for="nama_ortu">Nama Orang Tua/Wali</label>
+        <input type="text" id="nama_ortu" name="nama_ortu" required>
+
+        <label for="pekerjaan">Pekerjaan Orang Tua/Wali</label>
+        <input type="text" id="pekerjaan" name="pekerjaan">
+      </fieldset>
+
+      <!-- Tombol -->
+      <div class="btn">
+        <input type="submit" value="Daftar">
+        <input type="reset" value="Reset">
+      </div>
+    </form>
+  </div>
+</body>
+</html>
